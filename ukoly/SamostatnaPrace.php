@@ -7,4 +7,4 @@ $Základni $Udaje = [
         "Poslední výsledek:" => "24 bodů"
 ];
 $count
-("Celkový počet žáků") => (9)
+("Celkový počet žáků") => ("9")
