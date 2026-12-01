@@ -1,2 +1,2 @@
 # WEB-Projekt
-to je asi jedno
+Mykhailo Tserkunyk
