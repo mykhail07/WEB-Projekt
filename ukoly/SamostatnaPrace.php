@@ -8,3 +8,4 @@ $Základni $Udaje = [
 ];
 $count
 ("Celkový počet žáků") => ("9")
+d
